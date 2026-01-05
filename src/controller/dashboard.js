@@ -40,3 +40,14 @@ function handlepayer(){
     window.location.href="payer.html";
 }
 
+// RECUPERER L ELEMENT RECHARHER
+const btnrecharger=document.getElementById("recharger");
+
+btnrecharger.addEventListener("click",handlerecharge);
+
+function handlerecharge(){
+    setTimeout(() =>{
+        window.location.href="recharger.html";
+        
+    }, 1000);
+}

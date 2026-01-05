@@ -1,11 +1,5 @@
 const currentUser=JSON.parse(localStorage.getItem("currentUser"));
 
-if(!currentUser){
-    alert("d'abord il faut connecter");
-    window.location.href="login.html";
-}
-
-
 function payerPromise(user, montant, description) {
     return new Promise((resolve, reject) => {
 

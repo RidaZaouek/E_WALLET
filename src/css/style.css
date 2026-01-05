@@ -290,3 +290,14 @@
     border-radius: 8px;
     border: 1px solid #ddd;
     }
+
+
+    /*LA MISE FORM DU PAGE PAYER*/
+    body.body_payer{
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(to right, #f9dcee, #efdcf2);
+        color: #333;
+        line-height: 1.6;
+    }
+
+
